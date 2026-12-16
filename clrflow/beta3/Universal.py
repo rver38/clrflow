@@ -26,4 +26,4 @@ def stripAnsi(text:str):
     return ansiRegex.sub('',text)
 
 Missing = object()
-"a placeholder to differentiate an ungiven parameter from a paremeter being given as None"
+"a placeholder to differentiate an ungiven parameter from a parameter being given as None"
